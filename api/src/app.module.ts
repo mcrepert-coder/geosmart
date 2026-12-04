@@ -10,6 +10,7 @@ import { AppService } from './app.service';
 import { AuthModule } from './auth/auth.module';
 import { AuditModule } from './audit/audit.module';
 import { LandModule } from './land/land.module';
+import { DemoModule } from './demo/demo.module';
 import { ListingsModule } from './listings/listings.module';
 import { RateLimitGuard, rateLimitOptions } from './security/rate-limit';
 
@@ -48,6 +49,7 @@ import { RateLimitGuard, rateLimitOptions } from './security/rate-limit';
     AuthModule,
     AuditModule,
     LandModule,
+    DemoModule,
     ListingsModule,
   ],
   controllers: [AppController],
